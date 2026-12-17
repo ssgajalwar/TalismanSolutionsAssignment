@@ -1,0 +1,243 @@
+{
+  "encounters": [
+    {
+      "patient_summary": "Adult patient with right lateral elbow pain",
+      "subjective": [
+        {
+          "text": "Patient c/o right lateral elbow pain, onset several months ago.",
+          "source_quote": "I've had this pain on the outside of my right elbow now. I first started noticing it several months ago",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain initially mild, worsening over time.",
+          "source_quote": "but recently it's just been more painful",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No trauma or trigger at onset.",
+          "source_quote": "No, there wasn't any trauma or any triggers that I noticed",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain worse at end of work.",
+          "source_quote": "I was just feeling it a bit more at the end of work",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Rest alleviates pain.",
+          "source_quote": "if i really if i'm just resting the the elbow um it makes it better",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Ibuprofen helps with pain.",
+          "source_quote": "I've tried uh things like ibuprofen um which has helped with the the pain",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain described as achy, sometimes sharp with movement.",
+          "source_quote": "it's um kind of uh well it's achy and then sometimes depending on the the movement it can get It can be sharp as well",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain worsened by wrist movements, especially bending down.",
+          "source_quote": "So, like, really, it's mostly movements at my wrist. If I'm bending my wrist down, I can feel it",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain also worsened by heavy lifting at work.",
+          "source_quote": "or if I'm having to pick things up or hold heavy objects at work",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Patient reports pain level 4/10.",
+          "source_quote": "It is about a 4",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No prior episodes of similar pain.",
+          "source_quote": "And have you ever experienced this type of pain before? No, I haven't",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain worsening over past several months.",
+          "source_quote": "It's been getting worse",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Topical ointments provided some relief.",
+          "source_quote": "I did. Yeah, I tried some stuff that you can get at the drugstore, and it did help take the edge off a little bit",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Full range of motion in elbow and hand.",
+          "source_quote": "I am, yeah. I have full range of motion of both the elbow and hand",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain not preventing daily activities but becoming an issue at work.",
+          "source_quote": "but it is starting to become an issue with my job",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Pain localized to right lateral elbow, no radiation.",
+          "source_quote": "i kind of just feel it right over that that one spot",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No numbness or tingling in arm.",
+          "source_quote": "No. No numbness or tingling",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No other symptoms (e.g., weight loss, fevers, chills, fatigue).",
+          "source_quote": "Um, no, it's just been elbow pain",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Stable weight.",
+          "source_quote": "No, my weight's been stable over these last few months",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No recent sick contacts.",
+          "source_quote": "No, I haven't been around anybody who's been sick",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No recent travel.",
+          "source_quote": "Nope, I've been at home",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No smoking history.",
+          "source_quote": "No, I haven't smoked before",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No marijuana use.",
+          "source_quote": "No, I don't use that",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Occasional alcohol use (1 glass of wine/week).",
+          "source_quote": "Yeah, I'll have a glass of wine every once in a while, but maybe just one a week",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No family history of skeletal, muscular, or neurological issues.",
+          "source_quote": "No, nothing like that in the family",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No allergies.",
+          "source_quote": "No allergies",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Up to date on immunizations.",
+          "source_quote": "I am, yes",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Past medical history: C-section 17 years ago.",
+          "source_quote": "I had a surgery for a C-section for my son, but that's it",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "Current medications: Tylenol and Advil for pain.",
+          "source_quote": "No, I've just been taking Tylenol and Advil for the pain",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No redness or swelling at right lateral elbow.",
+          "source_quote": "No, I don't",
+          "basis": "patient_reported"
+        },
+        {
+          "text": "No deformity or misalignment of right elbow.",
+          "source_quote": "No, it looks the same",
+          "basis": "patient_reported"
+        }
+      ],
+      "objective": [
+        {
+          "text": "Pain at lateral elbow on palpation.",
+          "source_quote": "There's pain at the lateral elbow",
+          "basis": "clinician_observed"
+        },
+        {
+          "text": "No pain at medial elbow on palpation.",
+          "source_quote": "No pain",
+          "basis": "clinician_observed"
+        },
+        {
+          "text": "No pain in forearm or biceps on palpation.",
+          "source_quote": "No pain",
+          "basis": "clinician_observed"
+        },
+        {
+          "text": "Pain with wrist extension and flexion.",
+          "source_quote": "It does, yeah",
+          "basis": "clinician_observed"
+        },
+        {
+          "text": "No pain with elbow flexion.",
+          "source_quote": "uh no but that doesn't cause any pain",
+          "basis": "clinician_observed"
+        },
+        {
+          "text": "No pain with shoulder extension or adduction.",
+          "source_quote": "no nothing there",
+          "basis": "clinician_observed"
+        },
+        {
+          "text": "No pain with forearm pronation or supination.",
+          "source_quote": "No, that doesn't really cause any pain, pronation and supination",
+          "basis": "clinician_observed"
+        }
+      ],
+      "assessment": [
+        {
+          "text": "Suspected lateral epicondylitis (tennis elbow).",
+          "source_quote": "right now it seems like you may have a case of something called lateral epicondylitis so it's also known as tennis elbow"
+        }
+      ],
+      "plan": [
+        {
+          "text": "Activity modifications to avoid repetitive strain at work.",
+          "source_quote": "not doing things that are too repetitive, especially if it's using those extensor forearm muscles"
+        },
+        {
+          "text": "Use of compression sleeve.",
+          "source_quote": "you can use a compression sleeve as well"
+        },
+        {
+          "text": "Continue taking Tylenol or NSAIDs for pain.",
+          "source_quote": "Continue taking Tylenol or NSAIDs for the pain"
+        },
+        {
+          "text": "Physical therapy to increase mobility and strength.",
+          "source_quote": "physical therapy to increase mobility and strength in that arm"
+        },
+        {
+          "text": "Apply ice for pain and swelling.",
+          "source_quote": "apply things like ice to it for like the pain and swelling if you see any"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "asr_backend": "mlx",
+    "asr_model": "large-v3-turbo",
+    "asr_library_version": "0.4.3",
+    "asr_backend_fallback": null,
+    "audio_sha256": "104aa4b4f5a15e8ffdb3f6ddcee77c51af4e0195c04ffa57100fe6e17a27c2c2",
+    "llm_model_requested": "meta-llama/llama-3.3-70b-instruct",
+    "llm_model_returned": "meta-llama/llama-3.3-70b-instruct",
+    "judge_model": "meta-llama/llama-3.3-70b-instruct",
+    "prompt_sha256": "b0846ca3cca983a8451e55c7800d9fafa9083317b4151cda5ffc4017194c45ea",
+    "package_version": "0.1.0",
+    "started_at": "2026-12-17T06:03:40+00:00",
+    "finished_at": "2026-12-17T06:04:03+00:00"
+  }
+}

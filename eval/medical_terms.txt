@@ -1,0 +1,5 @@
+# Clinical terms for E2 (medical-term recall): one term per line, '#' starts a comment.
+# List the drugs, doses, anatomy and findings that appear in the HAND-CORRECTED reference transcript
+# (eval/reference_transcript.txt), exactly as they should be transcribed, e.g. a drug with its dose.
+# Matching is whole-phrase, case-insensitive, after punctuation/hyphen normalization.
+# Deliberately empty: the list must come from the verified reference, not from guesses about the audio.

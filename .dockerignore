@@ -1,0 +1,18 @@
+# Keep secrets, local state and bulky/irrelevant files out of the build context.
+.env
+.venv
+.git
+.github
+.mypy_cache
+.pytest_cache
+.ruff_cache
+.coverage
+__pycache__
+*.pyc
+outputs
+data
+docs
+notebooks
+eval
+tests
+.superpowers

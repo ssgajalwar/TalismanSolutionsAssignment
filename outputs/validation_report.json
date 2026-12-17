@@ -1,0 +1,129 @@
+{
+  "grounding_threshold": 85,
+  "short_quote_threshold": 92,
+  "ungrounded_items": [],
+  "so_decisions": [
+    {
+      "encounter": 0,
+      "text": "No redness or swelling at right lateral elbow.",
+      "source_quote": "No, I don't",
+      "self_label": "patient_reported",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows a question from the clinician, 'do you notice any redness or swelling?' and the patient responds with 'No, I don't', indicating the patient is reporting their observation.",
+      "action": "moved_to_subjective"
+    },
+    {
+      "encounter": 0,
+      "text": "No deformity or misalignment of right elbow.",
+      "source_quote": "No, it looks the same",
+      "self_label": "patient_reported",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows a question from the clinician, 'Does it seem misaligned or asymmetrical compared to your other elbow?' and the patient responds with 'No, it looks the same', indicating the patient is reporting their observation.",
+      "action": "moved_to_subjective"
+    },
+    {
+      "encounter": 0,
+      "text": "Pain at lateral elbow on palpation.",
+      "source_quote": "There's pain at the lateral elbow",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows the clinician instructing the patient to palpate their elbow and report any pain, and the patient responds with 'There's pain at the lateral elbow', indicating the patient is reporting their experience of pain.",
+      "action": "flagged_for_review"
+    },
+    {
+      "encounter": 0,
+      "text": "No pain at medial elbow on palpation.",
+      "source_quote": "No pain",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows the clinician asking about pain on the medial aspect, and the patient responds with 'No pain', indicating the patient is reporting their experience of no pain.",
+      "action": "flagged_for_review"
+    },
+    {
+      "encounter": 0,
+      "text": "No pain in forearm or biceps on palpation.",
+      "source_quote": "No pain",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "Although the context for statement 5 is incomplete, based on the pattern of the conversation, it is likely the patient is reporting their experience of no pain in response to a clinician's question or instruction.",
+      "action": "flagged_for_review"
+    },
+    {
+      "encounter": 0,
+      "text": "Pain with wrist extension and flexion.",
+      "source_quote": "It does, yeah",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows the clinician asking if a specific action hurts, and the patient responds with 'It does, yeah', indicating the patient is reporting their experience of pain.",
+      "action": "flagged_for_review"
+    },
+    {
+      "encounter": 0,
+      "text": "No pain with elbow flexion.",
+      "source_quote": "uh no but that doesn't cause any pain",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows the clinician asking about pain when flexing the elbow, and the patient responds with 'uh no but that doesn't cause any pain', indicating the patient is reporting their experience of no pain.",
+      "action": "flagged_for_review"
+    },
+    {
+      "encounter": 0,
+      "text": "No pain with shoulder extension or adduction.",
+      "source_quote": "no nothing there",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows the clinician asking about pain with shoulder extension, and the patient responds with 'no nothing there', indicating the patient is reporting their experience of no pain.",
+      "action": "flagged_for_review"
+    },
+    {
+      "encounter": 0,
+      "text": "No pain with forearm pronation or supination.",
+      "source_quote": "No, that doesn't really cause any pain, pronation and supination",
+      "self_label": "clinician_observed",
+      "rule_hits": [],
+      "judge_label": "patient_reported",
+      "judge_reason": "The context shows the clinician instructing the patient to perform specific actions (pronation and supination) and report any pain, and the patient responds with 'No, that doesn't really cause any pain', indicating the patient is reporting their experience of no pain.",
+      "action": "flagged_for_review"
+    }
+  ],
+  "judge_used": true,
+  "judge_skipped_reason": null,
+  "judge_error": null,
+  "summary": {
+    "ungrounded_items": 0,
+    "objective_items_checked": 9,
+    "moved_to_subjective": 2,
+    "flagged_for_review": 7,
+    "judge_used": true,
+    "judge_skipped_reason": null,
+    "judge_error": null
+  },
+  "llm_usage": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "response_format": "json_schema",
+    "prompt_tokens": 3710,
+    "completion_tokens": 1764
+  },
+  "provenance": {
+    "asr_backend": "mlx",
+    "asr_model": "large-v3-turbo",
+    "asr_library_version": "0.4.3",
+    "asr_backend_fallback": null,
+    "audio_sha256": "104aa4b4f5a15e8ffdb3f6ddcee77c51af4e0195c04ffa57100fe6e17a27c2c2",
+    "llm_model_requested": "meta-llama/llama-3.3-70b-instruct",
+    "llm_model_returned": "meta-llama/llama-3.3-70b-instruct",
+    "judge_model": "meta-llama/llama-3.3-70b-instruct",
+    "prompt_sha256": "b0846ca3cca983a8451e55c7800d9fafa9083317b4151cda5ffc4017194c45ea",
+    "package_version": "0.1.0",
+    "started_at": "2026-12-17T06:03:40+00:00",
+    "finished_at": "2026-12-17T06:04:03+00:00"
+  }
+}
